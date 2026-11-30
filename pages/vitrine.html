@@ -7,11 +7,8 @@
     <link rel="stylesheet" href="../css/vitrine.css" />
   </head>
   <body>
-    <header class="dflex">
-      <div
-        class="container dflex"
-        style="justify-content: space-between; width: 100%"
-      >
+    <header>
+      <div class="header-container">
         <div class="logo-container">
           <a href="../index.html">
             <img
@@ -33,32 +30,51 @@
         </nav>
       </div>
     </header>
-
     <main>
-      <div id="hero">
-        <img src="../images/aparelhos.jpg" alt="Técnico realizando reparo de celular" />
+      <section class="hero">
+        <img src="../images/aparelhos.avif" alt="">
+        <div id="infos">
+        <div class="infos-container">
+          <div class="infos-titulo">
+            <h2>Seminovo, sem insegurança</h2>
+            <p>
+              A tranquilidade de comprar com quem entende de reparo e revisão
+              detalhada.
+            </p>
+          </div>
 
-        <div id="hero-infos">
-          <p id="hi-titulo">Cada detalhe passa pelo nosso laboratório</p>
+          <div id="cards-infos">
+            <article class="card-info">
+              <h3>Garantia em cada negócio</h3>
+              <p>
+                Seu aparelho acompanhado de garantia.
+              </p>
+            </article>
 
-          <p id="hi-subtitulo">
-            Nosso protocolo combina testes técnicos, inspeção estética e
-            validação documental antes de qualquer aparelho chegar à vitrine.
-          </p>
+            <article class="card-info">
+              <h3>Bateria aprovada</h3>
+              <p>
+                Capacidade mínima de 85% e teste de carga.
+              </p>
+            </article>
 
-          <div id="lista-infos">
-            <ul id="lista-hero">
-              <li>Câmeras, sensores e biometria</li>
-              <li>Áudio, microfone e conectividade</li>
-              <li>Estrutura, botões e vedação</li>
-              <li>Tela, touch e brilho</li>
-              <li>Saúde da bateria e carregamento</li>
-              <li>IMEI, bloqueios e procedência</li>
-            </ul>
+            <article class="card-info">
+              <h3>Procedência verificada</h3>
+              <p>
+                IMEI consultado e histórico transparente.
+              </p>
+            </article>
+
+            <article class="card-info">
+              <h3>Pronto para usar</h3>
+              <p>
+                Aparelhos revisados e higienizados.
+              </p>
+            </article>
           </div>
         </div>
       </div>
-
+      </section>
       <section id="vitrine">
         <div id="vitrine-textos">
           <div>
@@ -68,8 +84,6 @@
               história.
             </p>
           </div>
-
-          <span id="quantidade-aparelhos">13 aparelhos disponíveis</span>
         </div>
 
         <div id="pesquisa-vitrine">
@@ -78,32 +92,9 @@
             id="p-busca"
             placeholder="Busque por modelo, marca ou armazenamento"
           />
-
-          <select id="s-marca">
-            <option value="" selected disabled>Marca</option>
-            <option value="samsung">Samsung</option>
-            <option value="motorola">Motorola</option>
-            <option value="apple">Apple</option>
-          </select>
-
-          <select id="s-armazenamento">
-            <option value="" selected disabled>Armazenamento</option>
-            <option value="64gb">64 GB</option>
-            <option value="128gb">128 GB</option>
-            <option value="256gb">256 GB</option>
-            <option value="512gb">512 GB</option>
-          </select>
-
-          <select id="s-condicao">
-            <option value="" selected disabled>Condição</option>
-            <option value="novo">Novo</option>
-            <option value="seminovo">Seminovo</option>
-            <option value="usado">Usado</option>
-          </select>
         </div>
 
         <div id="cards-vitrine">
-
           <article class="card-aparelho">
             <div class="card-imagem">
               <img src="../images/iphone-15-pro.jpg" alt="iPhone 15 Pro" />
@@ -133,7 +124,10 @@
 
           <article class="card-aparelho">
             <div class="card-imagem">
-              <img src="../images/galaxy-s24-ultra.webp" alt="Galaxy S24 Ultra" />
+              <img
+                src="../images/galaxy-s24-ultra.webp"
+                alt="Galaxy S24 Ultra"
+              />
             </div>
 
             <div class="card-conteudo">
@@ -238,63 +232,9 @@
               </button>
             </div>
           </article>
-
-        </div>
-
-        <div id="mais-aparelhos">
-          <button type="button">
-            Ver mais aparelhos <span>↗</span>
-          </button>
         </div>
       </section>
-
-      <section id="infos">
-        <div class="infos-container">
-          <div class="infos-titulo">
-            <h2>Seminovo, sem insegurança</h2>
-            <p>
-              A tranquilidade de comprar com quem entende de reparo e revisão
-              detalhada.
-            </p>
-          </div>
-
-          <div id="cards-infos">
-            <article class="card-info">
-              <div class="icone-info">✓</div>
-              <h3>Garantia em cada negócio</h3>
-              <p>
-                Seu aparelho acompanhado de garantia.
-              </p>
-            </article>
-
-            <article class="card-info">
-              <div class="icone-info">✓</div>
-              <h3>Bateria aprovada</h3>
-              <p>
-                Capacidade mínima de 85% e teste de carga.
-              </p>
-            </article>
-
-            <article class="card-info">
-              <div class="icone-info">✓</div>
-              <h3>Procedência verificada</h3>
-              <p>
-                IMEI consultado e histórico transparente.
-              </p>
-            </article>
-
-            <article class="card-info">
-              <div class="icone-info">✓</div>
-              <h3>Pronto para usar</h3>
-              <p>
-                Aparelhos revisados e higienizados.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="duvida">
+          <section id="duvida">
         <div class="duvida-container">
           <div class="duvida-textos">
             <h2>Ainda não encontrou o modelo ideal?</h2>
@@ -308,40 +248,6 @@
             Quero ser avisado
           </a>
         </div>
-      </section>
-
-      <footer id="footer">
-        <div class="footer-container">
-          <div class="footer-logo">
-            <img src="../images/atumalak2.png" alt="Logotipo BYTE" />
-            <p>
-              BYTE Assistência Técnica - Seu aparelho em boas mãos.
-              Qualidade, confiança e tecnologia em um só lugar.
-            </p>
-          </div>
-
-          <div class="footer-links">
-            <div>
-              <h4>Navegação</h4>
-              <a href="../telainicial.html">Home</a>
-              <a href="servicos.html">Serviços</a>
-              <a href="garantia.html">Garantia</a>
-              <a href="processos.html">Processos</a>
-            </div>
-
-            <div>
-              <h4>Suporte e Contato</h4>
-              <a href="sobre.html">Sobre nós</a>
-              <a href="faq.html">FAQ</a>
-              <a href="vitrine.html">Vitrine</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="footer-copy">
-          <p>© 2026 BYTE Assistência Técnica. Todos os direitos reservados.</p>
-        </div>
-      </footer>
     </main>
   </body>
 </html>
