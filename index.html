@@ -6,17 +6,11 @@
     <title>BYTE</title>
 
     <link rel="stylesheet" href="css/index.css" />
-    <link rel="stylesheet" href="css/footer.css" />
     <link rel="stylesheet" href="css/responsivo.css" />
+    <link rel="stylesheet" href="css/tema.css" />
+    <script src="js/tema.js"></script>
     <script src="js/menu.js" defer></script>
   </head>
-  <div vw class="enabled">
-    <div vw-access-button class="active"></div>
-    <div vw-plugin-wrapper>
-        <div class="vw-plugin-top-wrapper"></div>
-    </div>
-</div>
-<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
   <body>
     <header class="dflex">
       <div class="container dflex index-header-inner">
@@ -36,7 +30,6 @@
           <span></span>
           <span></span>
         </button>
-
         <nav>
           <ul class="menu-links">
             <li>
@@ -56,6 +49,18 @@
             <li><a href="pages/faq.html">FAQ</a></li>
           </ul>
         </nav>
+        <button
+          type="button"
+          class="tema-toggle"
+          role="switch"
+          aria-checked="false"
+          aria-label="Ativar modo escuro"
+          title="Alternar modo claro/escuro"
+        >
+          <span class="tema-icone sol">☀</span>
+          <span class="tema-icone lua">☾</span>
+          <span class="tema-knob"></span>
+        </button>
       </div>
     </header>
 
@@ -79,35 +84,5 @@
         </div>
       </div>
     </main>
-
-    <footer id="footer-pp">
-      <div id="p-footer-top">
-        <div id="p-footer-top-esquerda">
-          <img class="logo-footer" src="images/atumalak2.png" alt="Logotipo BYTE" />
-          <p>
-            BYTE Assistência Técnica - Seu aparelho em boas mãos. Qualidade, confiança e tecnologia em um só lugar.
-          </p>
-        </div>
-        <div id="lista-footer-pp">
-          <ul>
-            <li class="item-destaque-lista-pp">Navegação</li>
-            <li><a href="pages/servicos.html">Serviços</a></li>
-            <li><a href="pages/garantia.html">Garantia</a></li>
-            <li><a href="pages/processos.html">Processos</a></li>
-            <li><a href="pages/sobre.html">Sobre a empresa</a></li>
-          </ul>
-          <ul>
-            <li class="item-destaque-lista-pp">Suporte e Contato</li>
-            <li><a href="pages/vitrine.html">Vitrine</a></li>
-            <li><a href="pages/faq.html">FAQ</a></li>
-            <li><a href="pages/orcamento.html">Fale Conosco</a></li>
-            <li>Política de Privacidade</li>
-          </ul>
-        </div>
-      </div>
-      <div id="p-footer-bottom">
-        <p>© 2026 BYTE Assistência Técnica. Todos os direitos reservados.</p>
-      </div>
-    </footer>
   </body>
 </html>

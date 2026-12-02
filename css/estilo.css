@@ -67,3 +67,35 @@ main {
   height: calc(100vh - 60px);
   background-color: #000000;
 }
+/* === PÁGINA ORÇAMENTO === */
+.orc-conteudo {
+  max-width: 650px;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.orc-tag {
+  color: #a855f7;
+  font-weight: bold;
+  letter-spacing: 2px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.orc-titulo {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.orc-texto {
+  color: #b3b3b3;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.orc-texto-ultimo {
+  margin-bottom: 0;
+}

@@ -1,0 +1,440 @@
+/* =========================================================
+   TEMA CLARO / ESCURO
+   - Escuro  = o visual original do site (não mudamos nada)
+   - Claro   = as regras abaixo, que só valem quando o <html>
+               está com data-tema="claro"
+   Carregue este arquivo POR ÚLTIMO em cada página.
+   ========================================================= */
+
+/* ---------- Cores do modo claro (edite aqui para ajustar tudo) ---------- */
+html[data-tema="claro"] {
+  color-scheme: light;
+  --t-bg: #ffffff;        /* fundo principal */
+  --t-bg2: #f4f2f7;       /* fundo de seções alternadas */
+  --t-card: #ffffff;      /* fundo dos cartões */
+  --t-borda: #bdb6c9;     /* bordas (mais marcadas = mais fácil de enxergar) */
+  --t-texto: #0d0d10;     /* texto principal (quase preto) */
+  --t-mudo: #3a3542;      /* texto secundário (bem escuro, contraste alto) */
+  --t-destaque: #5f00b8;  /* roxo de destaque escurecido p/ boa leitura */
+}
+
+html[data-tema="escuro"] {
+  color-scheme: dark;
+}
+
+/* ---------- Interruptor (aparece nos dois modos) ---------- */
+.tema-toggle {
+  position: relative;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 56px;
+  height: 28px;
+  margin-left: 20px;
+  padding: 0 7px;
+  border: 1px solid #cfcfcf;
+  border-radius: 999px;
+  background-color: #e2dff0;
+  cursor: pointer;
+  font-size: 13px;
+  line-height: 1;
+  transition: background-color 0.25s ease;
+}
+
+.tema-toggle:focus-visible {
+  outline: 2px solid #8a00ff;
+  outline-offset: 2px;
+}
+
+.tema-icone {
+  position: relative;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.tema-icone.sol {
+  color: #f59e0b;
+}
+
+.tema-icone.lua {
+  color: #4b3a7a;
+}
+
+.tema-knob {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  z-index: 1;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+  transition: transform 0.25s ease;
+  pointer-events: none;
+}
+
+html[data-tema="escuro"] .tema-toggle {
+  background-color: #3b2a52;
+  border-color: #2a1d3b;
+}
+
+html[data-tema="escuro"] .tema-toggle .tema-knob {
+  transform: translateX(28px);
+  background-color: #f1f1f1;
+}
+
+html[data-tema="escuro"] .tema-icone.lua {
+  color: #c9b8ff;
+}
+
+/* Cabeçalho: espaço extra para o interruptor não apertar o menu */
+@media (min-width: 1025px) and (max-width: 1200px) {
+  .menu-links {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    margin-left: auto;
+  }
+  .tema-toggle {
+    margin-left: 10px;
+  }
+}
+
+/* =========================================================
+   MODO CLARO — regras por área
+   ========================================================= */
+
+/* ---------- Base ---------- */
+html[data-tema="claro"] body {
+  background-color: var(--t-bg);
+  color: var(--t-texto);
+}
+
+html[data-tema="claro"] main {
+  background-color: var(--t-bg);
+}
+
+html[data-tema="claro"] header {
+  border-bottom: 1px solid var(--t-borda);
+}
+
+/* ---------- Home (index) ---------- */
+html[data-tema="claro"] .index-container {
+  color: var(--t-texto);
+}
+
+html[data-tema="claro"] .hero-tag {
+  color: var(--t-destaque);
+}
+
+html[data-tema="claro"] .hero-subtitulo {
+  color: var(--t-mudo);
+}
+
+/* ---------- Orçamento ---------- */
+html[data-tema="claro"] .orc-conteudo {
+  color: var(--t-texto);
+}
+
+html[data-tema="claro"] .orc-tag {
+  color: var(--t-destaque);
+}
+
+html[data-tema="claro"] .orc-texto {
+  color: var(--t-mudo);
+}
+
+/* ---------- Serviços ---------- */
+html[data-tema="claro"] #s-main {
+  background-color: var(--t-bg);
+}
+
+html[data-tema="claro"] .s-tag {
+  color: var(--t-destaque);
+}
+
+html[data-tema="claro"] .s-topo h1,
+html[data-tema="claro"] .s-card h2 {
+  color: var(--t-texto);
+}
+
+html[data-tema="claro"] .s-topo p,
+html[data-tema="claro"] .s-card p {
+  color: var(--t-mudo);
+}
+
+html[data-tema="claro"] .s-card {
+  background-color: var(--t-bg2);
+  border-color: var(--t-borda);
+}
+
+/* ---------- FAQ ---------- */
+html[data-tema="claro"] .faq-container {
+  color: var(--t-texto);
+}
+
+html[data-tema="claro"] .faq-tag,
+html[data-tema="claro"] .faq-pergunta {
+  color: var(--t-destaque);
+}
+
+html[data-tema="claro"] .faq-subtitulo,
+html[data-tema="claro"] .faq-resposta {
+  color: var(--t-mudo);
+}
+
+html[data-tema="claro"] .faq-categoria-titulo {
+  color: var(--t-texto);
+}
+
+/* ---------- Garantia ---------- */
+html[data-tema="claro"] .garantia-container {
+  color: var(--t-texto);
+}
+
+html[data-tema="claro"] .garantia-tag-topo,
+html[data-tema="claro"] .garantia-label-secao {
+  color: var(--t-destaque);
+}
+
+html[data-tema="claro"] .garantia-subtitulo,
+html[data-tema="claro"] .garantia-texto,
+html[data-tema="claro"] .garantia-lista-mau-uso,
+html[data-tema="claro"] .garantia-passo-texto {
+  color: var(--t-mudo);
+}
+
+html[data-tema="claro"] .garantia-passo-badge {
+  background-color: var(--t-destaque);
+}
+
+/* ---------- Sobre ---------- */
+html[data-tema="claro"] #sobre-main {
+  background-color: var(--t-bg);
+  color: var(--t-texto);
+}
+
+html[data-tema="claro"] .sobre-texto h1 {
+  color: var(--t-texto);
+}
+
+html[data-tema="claro"] .sobre-texto p {
+  color: var(--t-mudo);
+}
+
+/* ---------- Processos ---------- */
+html[data-tema="claro"] #p-main {
+  background-color: var(--t-bg);
+}
+
+html[data-tema="claro"] #p-conteudo-principal {
+  background-color: var(--t-bg);
+}
+
+html[data-tema="claro"] #p-conteudo-principal h1,
+html[data-tema="claro"] .texto-processos {
+  color: var(--t-texto);
+}
+
+html[data-tema="claro"] .subtexto-processos {
+  color: var(--t-mudo);
+}
+
+html[data-tema="claro"] #info-cp {
+  background-color: #efe2fa;
+  color: var(--t-destaque);
+}
+
+html[data-tema="claro"] #p-conteudo-secundario,
+html[data-tema="claro"] #p-conteudo-terciario {
+  background-color: var(--t-bg2);
+}
+
+html[data-tema="claro"] .p-frase {
+  color: var(--t-destaque);
+}
+
+html[data-tema="claro"] #p-conteudo-secundario ul li {
+  background-color: var(--t-card);
+  border: 1px solid var(--t-borda);
+}
+
+html[data-tema="claro"] #p-cs-orientacao {
+  background-color: var(--t-card);
+  border: 1px solid var(--t-borda);
+}
+
+html[data-tema="claro"] #p-conteudo-terciario ul li:nth-child(odd) {
+  border: 1px solid var(--t-borda);
+}
+
+/* ---------- Vitrine ---------- */
+html[data-tema="claro"] .hero {
+  background-color: var(--t-bg);
+}
+
+html[data-tema="claro"] #vitrine {
+  background-color: var(--t-bg2);
+}
+
+html[data-tema="claro"] #duvida {
+  background-color: var(--t-bg);
+}
+
+html[data-tema="claro"] #v-titulo,
+html[data-tema="claro"] .infos-titulo h2 {
+  color: var(--t-texto);
+}
+
+html[data-tema="claro"] #v-subtitulo,
+html[data-tema="claro"] .infos-titulo p {
+  color: var(--t-mudo);
+}
+
+html[data-tema="claro"] #pesquisa-vitrine input {
+  background-color: var(--t-card);
+  border-color: var(--t-borda);
+  color: var(--t-texto);
+}
+
+html[data-tema="claro"] #pesquisa-vitrine input::placeholder {
+  color: var(--t-mudo);
+}
+
+html[data-tema="claro"] .card-aparelho {
+  background-color: var(--t-card);
+  border-color: var(--t-borda);
+  color: var(--t-texto);
+}
+
+html[data-tema="claro"] .card-imagem {
+  background: linear-gradient(145deg, #f3eefa, #e6d9f5);
+}
+
+html[data-tema="claro"] .card-descricao,
+html[data-tema="claro"] .card-detalhes span {
+  color: var(--t-mudo);
+}
+
+html[data-tema="claro"] .card-detalhes div {
+  background-color: var(--t-bg2);
+}
+
+html[data-tema="claro"] .card-detalhes strong {
+  color: var(--t-texto);
+}
+
+html[data-tema="claro"] .card-info {
+  border: 1px solid var(--t-borda);
+}
+
+/* ---------- Rodapé (todas as páginas) ---------- */
+html[data-tema="claro"] footer#footer-pp {
+  background-color: var(--t-bg2);
+  color: var(--t-mudo);
+  border-top: 1px solid var(--t-borda);
+}
+
+html[data-tema="claro"] .logo-footer {
+  filter: none;
+}
+
+html[data-tema="claro"] footer #p-footer-top-esquerda p,
+html[data-tema="claro"] footer #p-footer-bottom p {
+  color: var(--t-mudo);
+}
+
+html[data-tema="claro"] footer #lista-footer-pp li {
+  color: var(--t-mudo);
+}
+
+html[data-tema="claro"] footer #lista-footer-pp .item-destaque-lista-pp {
+  color: var(--t-texto);
+}
+
+html[data-tema="claro"] footer #lista-footer-pp a:hover {
+  color: var(--t-destaque);
+}
+
+html[data-tema="claro"] footer #p-footer-bottom {
+  border-top-color: var(--t-borda);
+}
+
+/* =========================================================
+   REFORÇO DE CONTRASTE (modo claro)
+   ========================================================= */
+
+/* Ícones do FAQ (o roxo vem escrito direto no SVG) */
+html[data-tema="claro"] .faq-categoria-titulo svg {
+  stroke: var(--t-destaque);
+}
+
+html[data-tema="claro"] .faq-categoria-titulo {
+  border-bottom-color: var(--t-destaque);
+}
+
+/* Botão da Home: roxo mais escuro para o texto branco ficar legível */
+html[data-tema="claro"] .btn-whatsapp-orcamento {
+  background-color: var(--t-destaque);
+}
+
+html[data-tema="claro"] .btn-whatsapp-orcamento:hover {
+  background-color: #480090;
+}
+
+/* Faixa roxa "Ainda não encontrou..." da Vitrine */
+html[data-tema="claro"] .duvida-textos p {
+  color: #ffffff;
+}
+
+html[data-tema="claro"] .btn-duvida {
+  color: var(--t-destaque);
+}
+
+/* Processos: textos pequenos em cinza claro -> cinza escuro */
+html[data-tema="claro"] #p-conteudo-secundario ul li .p-descricao-li,
+html[data-tema="claro"] #p-conteudo-terciario ul li .p-le-subdescricao,
+html[data-tema="claro"] #p-cs-orientacao {
+  color: var(--t-mudo);
+}
+
+html[data-tema="claro"] #p-conteudo-terciario ul li .p-le-titulo,
+html[data-tema="claro"] #p-conteudo-terciario ul li .p-le-tempo {
+  color: var(--t-destaque);
+}
+
+html[data-tema="claro"] .p-divisoria {
+  background-color: var(--t-destaque);
+}
+
+html[data-tema="claro"] #p-cs-alerta {
+  color: #4a3306;
+}
+
+html[data-tema="claro"] #p-conteudo-secundario ul li,
+html[data-tema="claro"] #p-conteudo-terciario ul li:nth-child(odd),
+html[data-tema="claro"] #p-cs-orientacao {
+  border-color: var(--t-borda);
+}
+
+/* Cabeçalho: texto do menu preto puro e roxo no hover */
+html[data-tema="claro"] .menu-links a {
+  color: #000000;
+}
+
+html[data-tema="claro"] .menu-links a:hover {
+  color: var(--t-destaque);
+}
+
+/* Foco visível com o teclado (acessibilidade) */
+html[data-tema="claro"] a:focus-visible,
+html[data-tema="claro"] button:focus-visible,
+html[data-tema="claro"] input:focus-visible {
+  outline: 3px solid var(--t-destaque);
+  outline-offset: 2px;
+}
